@@ -442,6 +442,11 @@ release workflow refuses to publish unless that file matches the source being re
 dotnet run --project tools/ZeroDep.Smoke -c Release -- <pdfFolder> [--sample=N | --all] [--seed=S] --attest
 ```
 
+## From the maker of Agni
+
+[Agni](https://github.com/isureshsubramanian/Agni) is a programming language for .NET that catches bugs your tests can
+miss. It is new, and feedback is welcome.
+
 ## License
 
 Licensed under the [Apache License 2.0](https://github.com/Nerttiyana-Technologies/ZeroDep/blob/main/LICENSE).
